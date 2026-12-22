@@ -131,3 +131,21 @@ deps.modmenu = "21.0.0"
 mod.mc_compat = "[26.3,26.4)"
 deps.neoforge = "26.3.0.0-beta"
 deps.neoforge_build = "26.3.0.101"
+
+["26.4"]
+loomx.loom_version = "1.20.2"
+mod.mc_range = "26.4-26.4.1"
+mod.mc_releases = ["26.4", "26.4.1"]
+deps.yacl = "3.9.12+26.4"
+deps.cloth = "26.4.173"
+
+[fabric."26.4"]
+mod.mc_compat = "~26.4"
+deps.fabric_loader = "0.20.1"
+deps.fabric_api = "0.170.1+26.4.1"
+deps.modmenu = "22.0.0-rc.3"
+
+[neoforge."26.4"]
+mod.mc_compat = "[26.4,26.5)"
+deps.neoforge = "26.4.0.0-beta"
+deps.neoforge_build = "26.4.1.5-beta"

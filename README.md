@@ -28,8 +28,8 @@ ___
 ## Supported Versions
 | Loader   | Minecraft     |
 |----------|---------------|
-| Fabric   | 1.19 - 26.3   |
-| NeoForge | 1.20.4 - 26.3 |
+| Fabric   | 1.19 - 26.4.1   |
+| NeoForge | 1.20.4 - 26.4.1 |
 
 Fabric needs [Fabric API](https://modrinth.com/mod/fabric-api). To change the settings in game, install
 [YetAnotherConfigLib](https://modrinth.com/mod/yacl) or [Cloth Config](https://modrinth.com/mod/cloth-config) and

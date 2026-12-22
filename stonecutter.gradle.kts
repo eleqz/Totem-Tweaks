@@ -3,7 +3,7 @@ plugins {
     id("totemtweaks.release")
 }
 
-stonecutter active "26.3-fabric"
+stonecutter active "26.4-fabric"
 
 stonecutter parameters {
     val (version, loader) = current.project.split('-', limit = 2)
